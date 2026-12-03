@@ -36,7 +36,10 @@
   .pr strong { letter-spacing: .08em; }
 
   h1 { margin: 0 0 .5rem; font-weight: 300; font-size: clamp(1.4rem, 4vw, 2rem); letter-spacing: .06em; line-height: 1.5; }
-  .lead { margin: 0 0 2rem; color: var(--sub); }
+  .lead { margin: 0 0 1.5rem; color: var(--sub); }
+  .about { margin: 0 0 2rem; padding: 1rem 1.2rem; border: 1px solid var(--rule); border-radius: 8px; background: #f7f8fa; }
+  .about h2 { margin: 0 0 .4rem; font-size: 1rem; color: var(--ink); }
+  .about p { margin: 0; font-size: .92rem; color: #404040; }
 
   .case { padding: 1.5rem 0; border-top: 1px solid var(--rule); }
   .case h2 { margin: 0 0 .3rem; font-size: 1.1rem; }
@@ -60,6 +63,11 @@
   <h1>事務作業を自動化するツール・サービス一覧</h1>
   <p class="lead">在宅・副業の事務作業（経費、請求書、予定管理など）を減らすためのツールやサービスを、目的別にまとめています。</p>
 
+  <section class="about">
+    <h2>このページについて</h2>
+    <p>CREATIVESITEでは、個人事業主やフリーランスの方に向けて、確定申告・請求書作成・開業手続きなど、日々の事務作業を効率化するツールの料金や使い方を紹介しています。記事は各サービスの公式サイトなどの公開情報を調査して整理し、確認した日付を明記しています。実際のご利用条件は、公式サイトでご確認ください。一部の記事にはアフィリエイト広告が含まれます。</p>
+  </section>
+
   <!--
     案件の追加方法: 下の #cases の中に、次の形のブロックを1つずつ追加する。
     data-key は URL の ?p=キー / #キー と対応する（例: /tools/?p=keihi, /tools/#keihi）。
@@ -78,6 +86,27 @@
       <p class="for">こんな人向け: 個人事業主で、確定申告をクラウドで済ませたい人</p>
       <p>3つのプランの料金とサポートの違いを、公式ページの情報をもとに整理しました。</p>
       <a class="btn" href="/tools/yayoi-aoiro-plan/">料金プランの違いを読む</a>
+    </section>
+
+    <section class="case" id="moneyforward" data-key="moneyforward">
+      <h2>マネーフォワード クラウド確定申告</h2>
+      <p class="for">こんな人向け: 個人事業主で、日々の記帳から確定申告までをクラウドで済ませたい人</p>
+      <p>3つのプランの料金と、消費税申告・サポートの違いを、公式サイトの情報をもとに整理しました。</p>
+      <a class="btn" href="/tools/moneyforward-kakutei-plan/">料金プランの違いを読む</a>
+    </section>
+
+    <section class="case" id="misoca" data-key="misoca">
+      <h2>Misoca（ミソカ）</h2>
+      <p class="for">こんな人向け: 請求書の作成をクラウドで済ませたい個人事業主・小規模事業者</p>
+      <p>無料プランと有料プランの料金、月に作れる請求書の数の違いを、公式サイトの情報をもとに整理しました。</p>
+      <a class="btn" href="/tools/misoca-plan/">料金プランの違いを読む</a>
+    </section>
+
+    <section class="case" id="kaigyo" data-key="kaigyo">
+      <h2>弥生のかんたん開業届</h2>
+      <p class="for">こんな人向け: これから個人事業主として開業する人</p>
+      <p>無料で作れる5つの書類と、登録から提出までの手順を、公式サイトの情報をもとに整理しました。</p>
+      <a class="btn" href="/tools/kaigyo-todoke/">作れる書類と手順を読む</a>
     </section>
   </div>
 </main>
